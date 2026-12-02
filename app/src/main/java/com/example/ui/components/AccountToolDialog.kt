@@ -204,7 +204,7 @@ fun AccountToolDialog(
     val isPpMode = tool.mode == AccountActionToolMode.PP
     val clipboard = LocalClipboardManager.current
 
-    val initialUrl = if (isPpMode) M_FB_PROFILE_URL else ACCOUNTS_CENTER_2FA_URL
+    val initialUrl = if (isPpMode) MBASIC_PP_URL else ACCOUNTS_CENTER_2FA_URL
 
     var currentUrl by remember(record.cUser, tool.mode) { mutableStateOf(initialUrl) }
     var loadProgress by remember { mutableIntStateOf(0) }

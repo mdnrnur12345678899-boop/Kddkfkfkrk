@@ -362,7 +362,7 @@ internal fun buildPpAutoUploadJs(
                 var vw = window.innerWidth || document.documentElement.clientWidth || 360;
                 var vh = window.innerHeight || document.documentElement.clientHeight || 640;
 
-                if (lowerHref.indexOf('/checkpoint') !== -1 || lowerHref.indexOf('/login') !== -1) {
+                if (lowerHref.indexOf('/checkpoint/block') !== -1 || lowerHref.indexOf('/checkpoint/disabled') !== -1) {
                     bridge.reportPpStage('checkpoint_error', 'please menual pp and 2fa this account has problem 🥲');
                     return;
                 }
