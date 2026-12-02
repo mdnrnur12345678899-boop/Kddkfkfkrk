@@ -1,0 +1,6 @@
+{
+  "name": "RC TOOLS V2",
+  "description": "RC TOOLS V2 Android automation workspace with in-app proxy and OTP tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

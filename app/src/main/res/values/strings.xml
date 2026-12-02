@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">RC TOOLS V2</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_web">View</string>
+    <string name="nav_ranges">Ranges</string>
+    <string name="nav_otp_api">OTP &amp; API</string>
+    <string name="create_account">Create Account</string>
+    <string name="web_count_label">Count (1–5)</string>
+    <string name="input_range_label">Range</string>
+    <string name="input_password_label">Input Password</string>
+    <string name="api_key_label">RCHUB API Key (X-RCHUB-KEY)</string>
+    <string name="base_url_label">Base URL</string>
+    <string name="balance_title">Account Balance</string>
+    <string name="request_number">Get Number</string>
+    <string name="waiting_otp">Waiting OTP…</string>
+    <string name="copy_success">Copied to clipboard</string>
+    <string name="target_url_display">limited.facebook.com/reg/</string>
+    <string name="setup_incomplete_warning">আগে setup ঠিক করে করুন</string>
+    <string name="nav_profile">Profile</string>
+</resources>
