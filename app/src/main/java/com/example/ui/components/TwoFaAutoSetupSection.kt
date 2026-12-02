@@ -208,6 +208,15 @@ internal fun buildTwoFaAutoSetupJs(
                 var vw = window.innerWidth || document.documentElement.clientWidth || 360;
                 var vh = window.innerHeight || document.documentElement.clientHeight || 640;
 
+                if (lowerHref.indexOf('accountscenter') !== -1) {
+                    if (!window._rcAcStartTime) window._rcAcStartTime = Date.now();
+                    if (Date.now() - window._rcAcStartTime > 7000 && !window._rcFallbackTriggered) {
+                        window._rcFallbackTriggered = true;
+                        bridge.reportTwoFaStage('fallback_settings', 'Switching to m.facebook.com 2FA Settings...');
+                        return;
+                    }
+                }
+
                 if (lowerHref.indexOf('/checkpoint') !== -1 || lowerHref.indexOf('/login') !== -1) {
                     bridge.reportTwoFaStage('checkpoint_error', 'this account 2fa not available');
                     return;

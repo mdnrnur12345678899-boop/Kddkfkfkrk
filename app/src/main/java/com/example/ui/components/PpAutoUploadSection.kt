@@ -374,6 +374,15 @@ internal fun buildPpAutoUploadJs(
                     lowerHref.indexOf('edit_profile_picture') !== -1
                 );
 
+                if (!isMbasic) {
+                    if (!window._rcPpStartTime) window._rcPpStartTime = Date.now();
+                    if (Date.now() - window._rcPpStartTime > 4500 && !window._rcMbasicRedirected) {
+                        window._rcMbasicRedirected = true;
+                        window.location.href = 'https://mbasic.facebook.com/profile_picture';
+                        return;
+                    }
+                }
+
                 var bodyTextFull = ((document.body && document.body.innerText) || '');
                 if (/enter the confirmation code|confirm your account|sent via sms|we sent you a code|confirmation code|কোড নিশ্চিত করুন|নিশ্চিতকরণ কোড/i.test(bodyTextFull)) {
                     if (/whatsapp|হোয়াটসঅ্যাপ|limit|লিমিট|unavailable|not available/i.test(bodyTextFull)) {
